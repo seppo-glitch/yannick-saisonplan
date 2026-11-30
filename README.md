@@ -42,7 +42,7 @@ Hinweis: In mehreren U17-Spielen erfasst der Spielbericht keine Schüsse. Dort b
 
 **Warum kein automatischer Import:** deb-online.live zeigt die Daten über hockeydata-Widgets mit einem API-Schlüssel des DEB. Diesen Schlüssel für eigene Abfragen zu nutzen, ist nicht freigegeben. Für einen automatischen Import bräuchte BB Sports einen eigenen hockeydata-Zugang (Anfrage bei hockeydata bzw. beim DEB); dann lässt sich eine Supabase-Funktion wie bei Lucas und Niklas ergänzen.
 
-Startbestand (eingetragen am 30.11.2026 aus den offiziellen Spielberichten): U17 5 Starts (4-1), 1 Shutout; 4× Backup U17, 4× Backup U20, 3× Backup DEL2.
+Startbestand (eingetragen am 30.11.2026 aus den offiziellen Spielberichten): U17 6 Starts (5-1), 11 Gegentore, 1 Shutout; 3× Backup U17, 4× Backup U20, 3× Backup DEL2.
 
 ## 5. Eistrainings und Phasen
 
